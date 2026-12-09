@@ -6,9 +6,9 @@
   var STORAGE_KEY = 'lv_store_promo';
   var LINKS = {
     telegram: 'https://t.me/keyraft',
-    setupExe: 'https://github.com/light-visual/nimbus-site/releases/download/v1.3.21/LightVisualLauncher-Setup-1.3.21.exe',
-    setupZip: 'https://github.com/light-visual/nimbus-site/releases/download/v1.3.21/LightVisualLauncher-Setup-1.3.21.zip',
-    portable: 'https://github.com/light-visual/nimbus-site/releases/download/v1.3.21/LightVisualLauncher-1.3.21-win32-x64.zip'
+    setupExe: 'https://github.com/light-visual/nimbus-site/releases/download/v1.3.22/LightVisualLauncher-Setup-1.3.22.exe',
+    setupZip: 'https://github.com/light-visual/nimbus-site/releases/download/v1.3.22/LightVisualLauncher-Setup-1.3.22.zip',
+    portable: 'https://github.com/light-visual/nimbus-site/releases/download/v1.3.22/LightVisualLauncher-1.3.22-win32-x64.zip'
   };
 
   function $(id) { return document.getElementById(id); }
