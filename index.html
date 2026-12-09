@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIGHT VISUAL Store — Premium PvP Client</title>
+<meta name="description" content="LIGHT VISUAL — премиальный PvP-клиент для Minecraft 1.21.11 Fabric. Прирост до +300–400 FPS, Target ESP, Target HUD и фирменный ClickGUI. Одна лицензия за $3, все обновления включены.">
+<meta name="theme-color" content="#07080d">
+<meta property="og:title" content="LIGHT VISUAL Store — Premium PvP Client">
+<meta property="og:description" content="Прирост до +300–400 FPS, Target ESP, Target HUD и фирменный ClickGUI. Одна лицензия за $3, все обновления включены.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C5CFF'/%3E%3Cstop offset='1' stop-color='%233FE0D0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='26' font-weight='800' text-anchor='middle' fill='%2307080d'%3ELV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body>
+<div class="aurora" aria-hidden="true">
+  <span class="blob b1"></span>
+  <span class="blob b2"></span>
+  <span class="blob b3"></span>
+  <span class="grid"></span>
+</div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="LIGHT VISUAL — на главную">
+      <span class="logo-mark">LV</span>
+      <span class="brand-text">LIGHT VISUAL</span>
+    </a>
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="#features">Возможности</a>
+      <a href="#fps">FPS</a>
+      <a href="#pricing">Цена</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary nav-buy" href="#pricing">Купить — $3</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#features">Возможности</a>
+    <a href="#fps">FPS</a>
+    <a href="#pricing">Цена</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn-primary" href="#pricing">Купить — $3</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="section wrap hero">
+    <div class="hero-copy">
+      <span class="badge"><i class="dot"></i> Light Visual 2.0 · Fabric 1.21.11</span>
+      <h1>PVP-клиент,<br><span class="grad">который не тормозит</span></h1>
+      <p class="lead">Фирменный ClickGUI, Target ESP и Target HUD в стиле Light Visual — плюс прирост до <strong>+300–400 FPS</strong> к базовому клиенту. Одна лицензия, все обновления.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="#pricing">Купить за $3</a>
+        <a class="btn btn-ghost btn-lg" href="#features">Возможности</a>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value">727</span>
+          <span class="stat-label">FPS в бою</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">+300–400</span>
+          <span class="stat-label">прирост FPS</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">29</span>
+          <span class="stat-label">модулей</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">6</span>
+          <span class="stat-label">версий MC</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="fps-float">
+        <span class="fps-float-label">FPS</span>
+        <span class="fps-float-value">727</span>
+        <span class="fps-float-trend">+300–400</span>
+      </div>
+      <div class="client-preview">
+        <div class="preview-glow"></div>
+        <div class="preview-card">
+          <div class="preview-top">
+            <span class="preview-brand">LIGHT VISUAL</span>
+            <span class="preview-dots"><i></i><i></i><i></i></span>
+          </div>
+          <div class="preview-tabs">
+            <span class="tab active">Visuals</span>
+            <span class="tab">HUD</span>
+            <span class="tab">PvP</span>
+            <span class="tab">World</span>
+          </div>
+          <div class="preview-modules">
+            <div class="module-row">
+              <span class="mod-name"><i class="mod-dot purple"></i>Target ESP</span>
+              <span class="mod-toggle on"></span>
+            </div>
+            <div class="module-row">
+              <span class="mod-name"><i class="mod-dot teal"></i>Target HUD</span>
+              <span class="mod-toggle on"></span>
+            </div>
+            <div class="module-row">
+              <span class="mod-name"><i class="mod-dot pink"></i>Hit Color</span>
+              <span class="mod-toggle on"></span>
+            </div>
+            <div class="module-row">
+              <span class="mod-name"><i class="mod-dot purple"></i>ClickGUI</span>
+              <span class="mod-toggle on"></span>
+            </div>
+            <div class="module-row muted">
+              <span class="mod-name"><i class="mod-dot"></i>Fullbright</span>
+              <span class="mod-toggle"></span>
+            </div>
+          </div>
+          <div class="preview-footer">
+            <span>Right Shift — открыть меню</span>
+            <span class="preview-fps">FPS: 727</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section wrap" id="features">
+    <div class="section-head reveal">
+      <span class="eyebrow">Возможности</span>
+      <h2>Всё, что нужно для <span class="grad nowrap">кристалл-пвп</span></h2>
+      <p class="section-sub">Не набор галочек, а законченный клиент: меню, HUD и эффекты в одном стиле.</p>
+    </div>
+    <div class="features-grid">
+      <article class="feature-card reveal">
+        <div class="feature-icon">⚡</div>
+        <h3>Реальный прирост FPS</h3>
+        <p>Оптимизированный рендер и лёгкий HUD: до +300–400 FPS к базовому клиенту, 727 FPS в бою на тестовой машине.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🎯</div>
+        <h3>Target ESP</h3>
+        <p>Обводка хитбокса и собственные частицы вокруг цели. Без частиц Minecraft — эффект одинаковый с любым ресурспаком.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🩸</div>
+        <h3>Target HUD</h3>
+        <p>Карточка цели с HP, бронёй и дистанцией. Плавные полосы, чёткие цифры, аккуратная анимация появления.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🪟</div>
+        <h3>ClickGUI</h3>
+        <p>Стеклянное меню Light Visual на Right Shift: категории, поиск, настройки и плавные переходы без визуального шума.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🎨</div>
+        <h3>Темы и акценты</h3>
+        <p>Фирменный фиолетово-бирюзовый стиль, живые градиенты и настраиваемый акцентный цвет интерфейса.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🛠️</div>
+        <h3>Обновления и поддержка</h3>
+        <p>Все будущие версии включены. Помощь с установкой и настройкой в Telegram @keyraft.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FPS -->
+  <section class="section wrap" id="fps">
+    <div class="fps-panel reveal">
+      <div class="fps-copy">
+        <span class="eyebrow">Производительность</span>
+        <h2>727 FPS вместо <span class="muted-strike">300</span></h2>
+        <p>Мы убрали лишние проходы рендера, заменили тяжёлые эффекты на собственный лёгкий рендер и оставили HUD, который не ест кадры. Разница видна сразу — особенно в замесах на кристаллах.</p>
+        <ul class="fps-list">
+          <li><span class="check">✓</span> Собственный particle renderer вместо частиц Minecraft</li>
+          <li><span class="check">✓</span> Лёгкий HUD без постоянных перестроений</li>
+          <li><span class="check">✓</span> Совместимость с Sodium и оптимизационными модами</li>
+        </ul>
+      </div>
+      <div class="fps-meter" aria-hidden="true">
+        <div class="fps-big">
+          <span class="fps-big-value">727</span>
+          <span class="fps-big-unit">FPS</span>
+        </div>
+        <div class="fps-bars">
+          <div class="fps-bar">
+            <span class="fps-bar-label">Базовый клиент</span>
+            <span class="fps-bar-track"><i style="width: 41%"></i></span>
+            <span class="fps-bar-value">~300</span>
+          </div>
+          <div class="fps-bar accent">
+            <span class="fps-bar-label">Light Visual</span>
+            <span class="fps-bar-track"><i style="width: 100%"></i></span>
+            <span class="fps-bar-value">727</span>
+          </div>
+        </div>
+        <span class="fps-footnote">Замер на тестовой машине · 1280×1024 · Fabric 1.21.11</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section wrap" id="pricing">
+    <div class="section-head reveal">
+      <span class="eyebrow">Цена</span>
+      <h2>Одна лицензия — <span class="grad">всё включено</span></h2>
+      <p class="section-sub">Разовая оплата $3. Все обновления и поддержка включены.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <article class="pricing-card reveal">
+        <div class="card-badge">Free</div>
+        <h3>Free Version</h3>
+        <div class="price-row">
+          <span class="price">$0</span>
+          <span class="period">навсегда</span>
+        </div>
+        <ul class="price-list">
+          <li><span class="check">✓</span> Базовые HUD-модули</li>
+          <li><span class="check">✓</span> Стандартный ClickGUI</li>
+          <li><span class="cross">✗</span> Target ESP / Target HUD</li>
+          <li><span class="cross">✗</span> Премиум темы</li>
+          <li><span class="cross">✗</span> Приоритетная поддержка</li>
+        </ul>
+        <a class="btn btn-outline btn-block" href="https://github.com/light-visual/nimbus-site/releases/download/v1.3.19/LightVisualLauncher-1.3.19-win32-x64.zip" rel="noopener">Скачать Free</a>
+        <p class="card-note">Portable-сборка, распакуйте и запустите.</p>
+      </article>
+
+      <article class="pricing-card featured reveal" id="premium-card">
+        <div class="card-badge popular">Premium · выбор игроков</div>
+        <h3>Premium Version</h3>
+        <div class="price-row" id="premium-price-row">
+          <span class="price" id="premium-price">$3</span>
+          <span class="price-old" id="premium-old" hidden>$3</span>
+          <span class="period" id="premium-period">разово</span>
+        </div>
+        <ul class="price-list">
+          <li><span class="check">✓</span> Всё из Free</li>
+          <li><span class="check">✓</span> Target ESP: 4 режима частиц</li>
+          <li><span class="check">✓</span> Target HUD с полной информацией</li>
+          <li><span class="check">✓</span> Премиум-темы и анимации</li>
+          <li><span class="check">✓</span> Приоритетная поддержка в Telegram</li>
+          <li><span class="check">✓</span> Бессрочные обновления</li>
+        </ul>
+
+        <div class="promo-section" id="promo-section">
+          <div class="promo-head">
+            <label for="promo">Промокод</label>
+          </div>
+          <div class="promo-row">
+            <input type="text" id="promo" placeholder="Введите промокод" maxlength="24" autocomplete="off" spellcheck="false">
+            <button class="btn btn-primary btn-small" id="apply-promo" type="button">Применить</button>
+          </div>
+          <div id="promo-result" role="status" aria-live="polite"></div>
+        </div>
+
+        <a class="btn btn-primary btn-block" id="buy-premium" href="https://t.me/keyraft" target="_blank" rel="noopener">Купить за $3</a>
+        <p class="card-note" id="premium-note">Оплата и выдача установщика — в Telegram @keyraft.</p>
+        <div class="download-links" id="download-links" hidden>
+          <a href="https://github.com/light-visual/nimbus-site/releases/download/v1.3.19/LightVisualLauncher-Setup-1.3.19.exe" rel="noopener">Setup .exe</a>
+          <a href="https://github.com/light-visual/nimbus-site/releases/download/v1.3.19/LightVisualLauncher-Setup-1.3.19.zip" rel="noopener">Setup .zip</a>
+          <a href="https://github.com/light-visual/nimbus-site/releases/download/v1.3.19/LightVisualLauncher-1.3.19-win32-x64.zip" rel="noopener">Portable .zip</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section wrap" id="faq">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Частые <span class="grad">вопросы</span></h2>
+    </div>
+    <div class="faq-list">
+      <details class="reveal">
+        <summary>Нужен ли отдельный Minecraft?</summary>
+        <p>Нет. Лаунчер сам устанавливает Fabric и нужную версию Minecraft. На выбор: 1.21.11, 26.1.2, 26.2, 1.21.4, 1.21 и 1.19.4.</p>
+      </details>
+      <details class="reveal">
+        <summary>Работает ли с Sodium?</summary>
+        <p>Да, клиент совместим с Sodium и другими оптимизационными модами. Именно поэтому FPS остаётся высоким даже в замесах.</p>
+      </details>
+      <details class="reveal">
+        <summary>Windows показывает предупреждение при запуске. Что делать?</summary>
+        <p>Установщик пока без цифровой подписи, поэтому SmartScreen может показать предупреждение. Используйте Portable-сборку из ZIP или нажмите «Подробнее → Выполнить в любом случае».</p>
+      </details>
+      <details class="reveal">
+        <summary>Как получить файл после оплаты?</summary>
+        <p>Напишите в Telegram <a href="https://t.me/keyraft" target="_blank" rel="noopener">@keyraft</a>. После оплаты вы получите установщик и доступ к обновлениям.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- DOWNLOADS -->
+  <section class="section wrap" id="downloads">
+    <div class="section-head reveal">
+      <span class="eyebrow">Загрузки</span>
+      <h2>Скачать <span class="grad">Light Visual</span></h2>
+      <p class="section-sub">Последняя опубликованная сборка — v1.3.19. Все файлы на GitHub Releases.</p>
+    </div>
+    <div class="download-grid">
+      <a class="download-card reveal" href="https://github.com/light-visual/nimbus-site/releases/download/v1.3.19/LightVisualLauncher-Setup-1.3.19.exe" rel="noopener">
+        <span class="download-icon">⚙️</span>
+        <span class="download-title">Setup .exe</span>
+        <span class="download-meta">86.8 MB · установщик</span>
+      </a>
+      <a class="download-card reveal" href="https://github.com/light-visual/nimbus-site/releases/download/v1.3.19/LightVisualLauncher-Setup-1.3.19.zip" rel="noopener">
+        <span class="download-icon">🗜️</span>
+        <span class="download-title">Setup .zip</span>
+        <span class="download-meta">86.8 MB · если SmartScreen</span>
+      </a>
+      <a class="download-card reveal" href="https://github.com/light-visual/nimbus-site/releases/download/v1.3.19/LightVisualLauncher-1.3.19-win32-x64.zip" rel="noopener">
+        <span class="download-icon">📦</span>
+        <span class="download-title">Portable .zip</span>
+        <span class="download-meta">117.4 MB · без установки</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="logo-mark">LV</span>
+          <span class="brand-text">LIGHT VISUAL</span>
+        </div>
+        <p>Премиальный PvP-клиент для Minecraft 1.21.11 Fabric.<br>Сделан для кристалл-пвп и чистого интерфейса.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <span class="footer-title">Продукт</span>
+          <a href="#features">Возможности</a>
+          <a href="#fps">FPS</a>
+          <a href="#pricing">Цена</a>
+          <a href="#downloads">Загрузки</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-title">Связь</span>
+          <a href="https://t.me/keyraft" target="_blank" rel="noopener">Telegram @keyraft</a>
+          <a href="https://github.com/light-visual/nimbus-site" target="_blank" rel="noopener">GitHub</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> LIGHT VISUAL</span>
+      <span>Minecraft не связан с этим проектом. MIT License.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="script.js"></script>
+</body>
+</html>
